@@ -13,7 +13,7 @@ public class RefJenisNotif {
 
     }
 
-    // getter & setter
+
     public Long getKdJnsNotif() { return KdJnsNotif; }
     public void setKdJnsNotif(Long KdJnsNotif) { this.KdJnsNotif = KdJnsNotif; }
 

@@ -12,7 +12,6 @@ import java.util.List;
 @Repository
 public class RefJenisNotifRepository {
 
-    // Tambahkan dsName DI SINI
     private final String dsName = "jdbc/dbMobile";  
 
     public List<RefJenisNotif> findAll() throws GlobalException {
@@ -21,7 +20,6 @@ public class RefJenisNotifRepository {
         List<RefJenisNotif> list = new ArrayList<>();
 
         try {
-            // Stored procedure tanpa parameter
             con.initQuery("EXEC usp_coba_get_ref_jenis_notif", QueryCode.CALL_SELECT);
 
             con.runQuery();

@@ -32,21 +32,7 @@ public class RefJenisNotifController {
 
         return ResponseEntity.ok(response);
     }
-//
-//    @GetMapping("/{id}")
-//    public ResponseEntity<Map<String, Object>> getProductById(@PathVariable Long id) {
-//        Product product = repo.findById(id);
-//        if (product == null) {
-//            Map<String, Object> errorResponse = new HashMap<>();
-//            errorResponse.put("status", "error");
-//            errorResponse.put("message", "Product not found");
-//            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(errorResponse);
-//        }
-//        Map<String, Object> response = new HashMap<>();
-//        response.put("status", "success");
-//        response.put("data", product);
-//        return ResponseEntity.ok(response);
-//    }
+
     @PostMapping
     public ResponseEntity<Map<String, Object>> createProduct(@RequestBody RefJenisNotif refJenisNotif) {
         Long newId = repo.save(refJenisNotif);
